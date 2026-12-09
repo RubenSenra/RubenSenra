@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Ruben Senra, deportivista de A Coruña">
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000814" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#000814" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6c2" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fff6c2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="260" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="#f4f8fc"/>
+    <g fill="#0b5cab">
+      <rect x="0" width="125" height="260"/>
+      <rect x="250" width="125" height="260"/>
+      <rect x="500" width="125" height="260"/>
+      <rect x="750" width="125" height="260"/>
+    </g>
+    <rect width="1000" height="260" fill="url(#shade)"/>
+    <g transform="translate(830 52)">
+      <circle r="90" fill="url(#glow)">
+        <animate attributeName="opacity" values="0.15;1;0.15" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g stroke="#0a2540" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M770 215 L790 190 L870 190 L890 215 Z" fill="#6b7a8c"/>
+      <rect x="800" y="95" width="60" height="100" fill="#e9e2cf"/>
+      <rect x="808" y="62" width="44" height="33" fill="#efe9d8"/>
+      <rect x="815" y="36" width="30" height="26" fill="#e9e2cf"/>
+      <rect x="820" y="22" width="20" height="14" fill="#ffe27a"/>
+      <path d="M816 22 L830 8 L844 22 Z" fill="#0a2540"/>
+      <g stroke-width="2" fill="#0a2540">
+        <rect x="826" y="165" width="8" height="18"/>
+        <rect x="822" y="118" width="6" height="12"/>
+        <rect x="832" y="118" width="6" height="12"/>
+        <rect x="826" y="74" width="8" height="12" />
+      </g>
+    </g>
+    <g>
+      <path fill="#07396f" opacity="0.95" d="M-200 205 q50 -22 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V260 H-200 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="200 0" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path fill="#0d4f99" opacity="0.95" d="M-200 228 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V260 H-200 Z">
+        <animateTransform attributeName="transform" type="translate" from="200 0" to="0 0" dur="5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g>
+      <rect x="50" y="62" width="640" height="136" rx="18" fill="#061f3d" opacity="0.88"/>
+      <rect x="50" y="62" width="640" height="136" rx="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+      <text x="82" y="132" font-family="Verdana, Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Ruben Senra
+        <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+      </text>
+      <text x="84" y="173" font-family="Verdana, Arial, Helvetica, sans-serif" font-size="22" fill="#9fcbff">Deportivista de coraz&#243;n  |  A Coru&#241;a
+        <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="1.2s" fill="freeze"/>
+      </text>
+    </g>
+  </g>
+</svg>
