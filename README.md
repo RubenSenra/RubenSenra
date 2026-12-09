@@ -52,6 +52,7 @@ Soy un estudiante apasionado por la programación que está dando sus primeros p
 
 ## Contacto
 
-GitHub: [@RubenSenra](https://github.com/RubenSenra)
+GitHub: [@RubenSenra](https://github.com/RubenSenra)  
+LinkedIn: [Rubén Senra Pérez](https://www.linkedin.com/in/rub%C3%A9n-senra-p%C3%A9rez-12a149310/)
 
 ![Pie con franjas del Deportivo](https://raw.githubusercontent.com/RubenSenra/RubenSenra/734983f5c82e6e966701dcd4c3e33e4be0552df1/footer.svg)
