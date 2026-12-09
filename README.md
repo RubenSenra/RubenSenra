@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner del Deportivo con la Torre de Hércules](https://raw.githubusercontent.com/RubenSenra/RubenSenra/c244e596efe479b54a87a478806c802ddda6aee6/banner.svg)
+![Banner del Deportivo con la Torre de Hércules](https://raw.githubusercontent.com/RubenSenra/RubenSenra/274b45d3ed437b9368a95ed6f2c2b342581ebbba/banner.svg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hola%2C+bienvenido+a+mi+perfil+%F0%9F%91%8B;Aprendiendo+Java+y+HTML;Practicando+con+Git+y+GitHub;Siempre+aprendiendo+algo+nuevo)](https://github.com/RubenSenra)
 
@@ -64,4 +64,4 @@ Soy un estudiante apasionado por la programación que está dando sus primeros p
 
 GitHub: [@RubenSenra](https://github.com/RubenSenra)
 
-![Pie con franjas del Deportivo](https://raw.githubusercontent.com/RubenSenra/RubenSenra/c244e596efe479b54a87a478806c802ddda6aee6/footer.svg)
+![Pie con franjas del Deportivo](https://raw.githubusercontent.com/RubenSenra/RubenSenra/274b45d3ed437b9368a95ed6f2c2b342581ebbba/footer.svg)
