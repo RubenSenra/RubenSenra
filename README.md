@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ruben Senra, deportivista de A Coruña](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/banner.svg)
+![Banner del Deportivo con la Torre de Hércules](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/banner.svg?v=2)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hola%2C+bienvenido+a+mi+perfil+%F0%9F%91%8B;Aprendiendo+Java+y+HTML;Practicando+con+Git+y+GitHub;Siempre+aprendiendo+algo+nuevo)](https://github.com/Djalminhagod)
 
@@ -64,4 +64,4 @@ Soy un estudiante apasionado por la programación que está dando sus primeros p
 
 GitHub: [@Djalminhagod](https://github.com/Djalminhagod)
 
-![Aúpa Depor](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/footer.svg)
+![Pie con franjas del Deportivo](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/footer.svg?v=2)
