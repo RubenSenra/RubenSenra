@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Franjas del Deportivo, mar y Torre de Hércules con un balón haciendo una jugada de Djalminha">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Ruben Senra. Franjas del Deportivo, mar y Torre de Hércules">
   <defs>
     <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#000814" stop-opacity="0.05"/>
@@ -8,10 +8,16 @@
       <stop offset="0" stop-color="#fff6c2" stop-opacity="0.95"/>
       <stop offset="1" stop-color="#fff6c2" stop-opacity="0"/>
     </radialGradient>
-    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="5" result="t"/>
-      <feDisplacementMap in="SourceGraphic" in2="t" scale="4"/>
-    </filter>
+    <g id="t"><path d="M78 0V1760H618Q753 1760 822 1698Q891 1637 914 1526Q938 1416 938 1267Q938 1123 902 1037Q865 951 764 918Q847 901 880 836Q914 770 914 666V0H567V689Q567 766 536 784Q504 803 434 803V0ZM436 1108H521Q594 1108 594 1267Q594 1370 578 1402Q562 1434 518 1434H436Z" transform="translate(56.0 152) scale(0.0547 -0.0547)"/>
+    <path d="M485 -16Q265 -16 161 108Q57 231 57 471V1760H399V485Q399 441 404 400Q409 360 427 334Q445 308 485 308Q526 308 544 334Q562 359 566 400Q571 441 571 485V1760H913V471Q913 231 809 108Q705 -16 485 -16Z" transform="translate(113.4 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H555Q747 1760 834 1666Q922 1573 922 1358V1281Q922 1157 878 1080Q833 1003 742 979Q861 949 902 838Q942 728 942 569Q942 398 910 270Q878 142 794 71Q710 0 555 0ZM422 1097H494Q543 1097 557 1135Q571 1173 571 1226V1403Q571 1488 496 1488H422ZM457 310Q594 310 594 440V660Q594 735 572 778Q549 822 487 822H422V312Q444 310 457 310Z" transform="translate(170.4 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H782V1420H436V1077H768V746H436V343H805V0Z" transform="translate(228.0 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H440L602 917V1760H942V0H598L422 880V0Z" transform="translate(278.1 152) scale(0.0547 -0.0547)"/>
+    <path d="M496 -16Q255 -16 148 104Q42 224 42 486V658H390V438Q390 377 408 342Q427 308 473 308Q521 308 540 336Q558 364 558 428Q558 509 542 564Q526 618 486 668Q447 717 377 783L219 933Q42 1100 42 1315Q42 1540 146 1658Q251 1776 449 1776Q691 1776 792 1647Q894 1518 894 1255H536V1376Q536 1412 516 1432Q495 1452 460 1452Q418 1452 398 1428Q379 1405 379 1368Q379 1331 399 1288Q419 1245 478 1189L681 994Q742 936 793 872Q844 807 875 722Q906 636 906 513Q906 265 814 124Q723 -16 496 -16Z" transform="translate(368.1 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H782V1420H436V1077H768V746H436V343H805V0Z" transform="translate(423.8 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H440L602 917V1760H942V0H598L422 880V0Z" transform="translate(473.9 152) scale(0.0547 -0.0547)"/>
+    <path d="M78 0V1760H618Q753 1760 822 1698Q891 1637 914 1526Q938 1416 938 1267Q938 1123 902 1037Q865 951 764 918Q847 901 880 836Q914 770 914 666V0H567V689Q567 766 536 784Q504 803 434 803V0ZM436 1108H521Q594 1108 594 1267Q594 1370 578 1402Q562 1434 518 1434H436Z" transform="translate(533.7 152) scale(0.0547 -0.0547)"/>
+    <path d="M30 0 200 1760H797L964 0H631L606 284H394L372 0ZM419 565H579L502 1460H486Z" transform="translate(591.1 152) scale(0.0547 -0.0547)"/></g>
     <clipPath id="frame"><rect width="1000" height="260" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
@@ -42,31 +48,14 @@
         <rect x="846" y="74" width="8" height="12"/>
       </g>
     </g>
-    <g filter="url(#wobble)" fill="none" stroke-linecap="round" stroke-dasharray="1 12">
-      <path d="M70 200 C140 40 270 20 306 120 C334 196 226 200 250 128 C272 62 400 56 470 140 C520 198 610 196 700 150 C730 135 750 130 770 140" stroke="#ffffff" stroke-width="8">
-        <animate attributeName="stroke-dashoffset" from="0" to="-52" dur="2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M70 200 C140 40 270 20 306 120 C334 196 226 200 250 128 C272 62 400 56 470 140 C520 198 610 196 700 150 C730 135 750 130 770 140" stroke="#0a2540" stroke-width="3.5">
-        <animate attributeName="stroke-dashoffset" from="0" to="-52" dur="2s" repeatCount="indefinite"/>
-      </path>
-    </g>
-    <g>
-      <circle r="17" fill="#ffffff" stroke="#0a2540" stroke-width="2.5"/>
-      <polygon points="0,-7.1 6.8,-2.2 4.2,5.8 -4.2,5.8 -6.8,-2.2" fill="#0a2540"/>
-      <g stroke="#0a2540" stroke-width="1.6">
-        <line x1="0" y1="-7.1" x2="0" y2="-16"/>
-        <line x1="6.8" y1="-2.2" x2="15.2" y2="-5"/>
-        <line x1="4.2" y1="5.8" x2="9.4" y2="13"/>
-        <line x1="-4.2" y1="5.8" x2="-9.4" y2="13"/>
-        <line x1="-6.8" y1="-2.2" x2="-15.2" y2="-5"/>
-      </g>
-      <animateMotion dur="6s" repeatCount="indefinite" rotate="0" path="M70 200 C140 40 270 20 306 120 C334 196 226 200 250 128 C272 62 400 56 470 140 C520 198 610 196 700 150 C730 135 750 130 770 140"/>
-    </g>
+    <use href="#t" transform="translate(5 5)" fill="#05223f"/>
+    <use href="#t" fill="#ffffff" stroke="#0a2540" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/>
+    <use href="#t" fill="#ffffff"/>
     <g fill="#ffd54a" stroke="#0a2540" stroke-width="1.2" stroke-linejoin="round">
-      <path d="M0 -10 Q0 0 10 0 Q0 0 0 10 Q0 0 -10 0 Q0 0 0 -10 Z" transform="translate(215 60)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></path>
-      <path d="M0 -8 Q0 0 8 0 Q0 0 0 8 Q0 0 -8 0 Q0 0 0 -8 Z" transform="translate(420 70)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></path>
-      <path d="M0 -9 Q0 0 9 0 Q0 0 0 9 Q0 0 -9 0 Q0 0 0 -9 Z" transform="translate(600 110)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></path>
-      <path d="M0 -7 Q0 0 7 0 Q0 0 0 7 Q0 0 -7 0 Q0 0 0 -7 Z" transform="translate(130 120)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></path>
+      <path d="M0 -10 Q0 0 10 0 Q0 0 0 10 Q0 0 -10 0 Q0 0 0 -10 Z" transform="translate(705 62)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></path>
+      <path d="M0 -8 Q0 0 8 0 Q0 0 0 8 Q0 0 -8 0 Q0 0 0 -8 Z" transform="translate(748 128)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></path>
+      <path d="M0 -9 Q0 0 9 0 Q0 0 0 9 Q0 0 -9 0 Q0 0 0 -9 Z" transform="translate(955 96)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></path>
+      <path d="M0 -7 Q0 0 7 0 Q0 0 0 7 Q0 0 -7 0 Q0 0 0 -7 Z" transform="translate(965 40)"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></path>
     </g>
     <g>
       <path fill="#07396f" opacity="0.95" d="M-200 205 q50 -22 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V260 H-200 Z">
