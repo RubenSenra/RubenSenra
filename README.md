@@ -50,16 +50,6 @@ Soy un estudiante apasionado por la programación que está dando sus primeros p
 
 </div>
 
-## Proyectos destacados
-
-| Proyecto | Descripción |
-|---|---|
-| [Protecto1](https://github.com/RubenSenra/Protecto1) | Primer proyecto en Java |
-| [ejercicioIF](https://github.com/RubenSenra/ejercicioIF) | Ejercicios con estructuras condicionales en Java |
-| [bucles](https://github.com/RubenSenra/bucles) | Ejercicios con bucles en Java |
-| [Array](https://github.com/RubenSenra/Array) | Ejercicios con arrays en Java |
-| [HTML](https://github.com/RubenSenra/HTML) | Primeras páginas web con HTML |
-
 ## Contacto
 
 GitHub: [@RubenSenra](https://github.com/RubenSenra)
