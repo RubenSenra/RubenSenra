@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner del Deportivo con la Torre de Hércules](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/banner.svg?v=2)
+![Banner del Deportivo con la Torre de Hércules](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/14a1e63bfdaa3239365c279f4bcd29ffb45b9793/banner.svg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hola%2C+bienvenido+a+mi+perfil+%F0%9F%91%8B;Aprendiendo+Java+y+HTML;Practicando+con+Git+y+GitHub;Siempre+aprendiendo+algo+nuevo)](https://github.com/Djalminhagod)
 
@@ -64,4 +64,4 @@ Soy un estudiante apasionado por la programación que está dando sus primeros p
 
 GitHub: [@Djalminhagod](https://github.com/Djalminhagod)
 
-![Pie con franjas del Deportivo](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/main/footer.svg?v=2)
+![Pie con franjas del Deportivo](https://raw.githubusercontent.com/Djalminhagod/Djalminhagod/14a1e63bfdaa3239365c279f4bcd29ffb45b9793/footer.svg)
