@@ -1,14 +1,14 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=venom&color=0:ff512f,100:dd2476&height=240&section=header&text=Ruben%20Senra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Estudiante%20del%20Liceo%20La%20Paz&descAlignY=60&descSize=24)
+![Banner](https://capsule-render.vercel.app/api?type=slice&color=gradient&customColorList=6,11,20&height=260&section=header&text=Ruben%20Senra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Java%20%7C%20HTML%20%7C%20Git&descAlignY=62&descSize=24)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hola%2C+bienvenido+a+mi+perfil+%F0%9F%91%8B;Estudiante+del+Liceo+La+Paz;Aprendiendo+Java+y+HTML;Practicando+con+Git+y+GitHub;Siempre+aprendiendo+algo+nuevo)](https://github.com/Djalminhagod)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hola%2C+bienvenido+a+mi+perfil+%F0%9F%91%8B;Aprendiendo+Java+y+HTML;Practicando+con+Git+y+GitHub;Siempre+aprendiendo+algo+nuevo)](https://github.com/Djalminhagod)
 
 </div>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="saludo"> Estudiante del Liceo La Paz (A Coruña, España). Estoy aprendiendo a programar con **Java**, **HTML** y **Git**.
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="saludo"> Estudiante de desarrollo de software en A Coruña, España. Estoy aprendiendo a programar con **Java**, **HTML** y **Git**.
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ## Sobre mí
 
-Soy estudiante del Liceo La Paz y un apasionado por la programación que está dando sus primeros pasos en el desarrollo de software. Me gusta resolver problemas, entender cómo funcionan las cosas por dentro y aprender algo nuevo cada día. Actualmente practico con ejercicios de lógica y estructuras de control, y trabajo con control de versiones usando Git y GitHub.
+Soy un estudiante apasionado por la programación que está dando sus primeros pasos en el desarrollo de software. Me gusta resolver problemas, entender cómo funcionan las cosas por dentro y aprender algo nuevo cada día. Actualmente practico con ejercicios de lógica y estructuras de control, y trabajo con control de versiones usando Git y GitHub.
 
 ## Qué estoy aprendiendo
 
@@ -64,4 +64,4 @@ Soy estudiante del Liceo La Paz y un apasionado por la programación que está d
 
 GitHub: [@Djalminhagod](https://github.com/Djalminhagod)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=gradient&customColorList=6,11,20&height=140&section=footer)
